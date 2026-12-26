@@ -86,8 +86,9 @@ Open PowerShell and run these commands from the location where you want the proj
 1. Clone the repository. Replace the example URL with the repository URL you use:
 
    ```powershell
-   git clone https://github.com/your-username/Placement-Portal.git
-   cd Placement-Portal
+        git clone https://github.com/bishalgupta911bg-web/Placement_portal.git
+        cd Placement_portal
+
    ```
 
 2. Create and activate a virtual environment:
