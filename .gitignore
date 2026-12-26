@@ -9,6 +9,7 @@ venv/
 
 # SQLite database
 *.db
+!database/placement.db
 *.sqlite
 *.sqlite3
 
